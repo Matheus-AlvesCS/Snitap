@@ -94,6 +94,49 @@ section.gallery {
       border-radius: 50%;
     }
   }
+
+  @media screen and (max-width: 50rem) {
+    padding: 1.5rem;
+
+    & header {
+      & span {
+        font-size: 0.75rem;
+      }
+
+      & h2 {
+        font-size: 1.5rem;
+      }
+    }
+
+    & .content {
+      grid-template-areas: none;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    & figure {
+      & > img {
+        height: auto;
+        aspect-ratio: 1/1;
+      }
+
+      &:nth-child(1) {
+        grid-area: initial;
+      }
+
+      &:nth-child(2) {
+        grid-area: initial;
+      }
+
+      &:nth-child(3) {
+        grid-area: initial;
+      }
+
+      &:nth-child(4) {
+        grid-area: initial;
+      }
+    }
+  }
 }
 
 @keyframes image-appear {

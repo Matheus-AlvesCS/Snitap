@@ -25,6 +25,10 @@
     background-position: 0 50%;
     animation: bg-gradient 20s ease infinite;
   }
+
+  @media screen and (max-width: 50rem) {
+    padding-block: 1.5rem;
+  }
 }
 
 @keyframes bg-gradient {
